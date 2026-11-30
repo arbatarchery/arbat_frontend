@@ -1,0 +1,174 @@
+.aero {
+  color-scheme: dark;
+  --tinta: #f4f5f7;
+  --papel: #0d1116;
+  --piedra: #1b242d;
+  --grafito: #c3ccd6;
+  --borde: #546574;
+  --diana: #ff9a50;
+  --aero-panel: #202c37;
+  --aero-glass: linear-gradient(153deg, #344454 0%, #202c37 56%, #1b242d 100%);
+  color: var(--tinta);
+  background: radial-gradient(ellipse at 75% 5%, #233544, transparent 54rem), var(--papel);
+}
+
+.aero .site-header {
+  background-color: #222d38;
+  background-image: linear-gradient(#ffffff12, #00000022);
+}
+
+.aero .site-header .site-logo img { height: 56px; }
+.aero .header-fila { gap: 12px; }
+.aero .site-nav { gap: clamp(12px, 1.6vw, 22px); }
+.aero .site-nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+.aero :is(.btn-primary, .nav-cta, .site-nav a.nav-cta-reservar) {
+  color: #23160d;
+  background: var(--diana);
+}
+.aero .site-nav a.nav-cta-reservar:hover { color: #23160d; }
+.aero :is(.btn-primary, .nav-cta) { white-space: normal; }
+
+.aero :is(.btn-primary, .nav-cta) .ring-icon,
+.aero :is(.btn-primary, .nav-cta) .ring-icon::after { border-color: currentColor; }
+.aero :is(.btn-primary, .nav-cta) .ring-icon::after { background: currentColor; }
+
+.aero .aero-toggle {
+  min-height: 44px;
+  padding: .45rem .7rem;
+  background: var(--piedra);
+  color: var(--tinta);
+  border: 1px solid #81909d;
+  border-radius: 8px;
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+
+.aero-toggle[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--diana); }
+
+.aero .aero-skip {
+  position: absolute;
+  z-index: 100;
+  top: .75rem;
+  left: .75rem;
+  padding: .6rem 1rem;
+  background: var(--papel);
+  transform: translateY(-180%);
+}
+.aero .aero-skip:focus { transform: none; }
+
+.aero :is(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #ffd29e;
+  outline-offset: 3px;
+}
+
+.aero :is(.card, .instructor-header, .target-panel, .control-panel, .score-section,
+  .session-options, .athlete, .athlete-picker, .period-bar, .kpi, .history-card) {
+  background-color: var(--aero-panel);
+  background-image: var(--aero-glass);
+  border-color: var(--borde);
+  box-shadow: inset 0 1px #d4eaff1a, 0 10px 28px #0003;
+}
+
+.aero .card { transition: none; }
+.aero .card:hover { transform: none; border-color: var(--diana); }
+.aero .instructor-header, .aero .instructor-bio {
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.aero .instructor-bio { background: var(--piedra); }
+.aero .instructor-header-info { min-width: 0; overflow-wrap: anywhere; }
+
+.aero-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .96fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.aero .hero { padding-block: clamp(2.75rem, 6vw, 5.25rem); }
+.aero .hero h1 { font-size: clamp(2.25rem, 4.5vw, 4.4rem); line-height: 1.06; }
+.aero .hero .lema { display: block; margin-top: .3em; color: var(--diana); }
+.aero .ring-bg { display: none; }
+
+.aero-hero-photo {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #728795;
+  border-radius: 20px;
+  box-shadow: 0 14px 44px #0006;
+}
+.aero-hero-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.2;
+  object-fit: cover;
+  object-position: center 57%;
+  filter: brightness(.83) saturate(.8);
+}
+.aero-hero-photo figcaption {
+  position: absolute;
+  bottom: .75rem;
+  left: .75rem;
+  padding: .4rem .65rem;
+  background: #151c24ed;
+  border: 1px solid #758695;
+  border-radius: 8px;
+  font-size: .875rem;
+  backdrop-filter: blur(10px);
+}
+
+.aero .app-entrenamiento,
+.aero .training-history { background: transparent; --muted: var(--grafito); }
+
+.aero .app-entrenamiento :is(.heading, .heading h1, .sync-desktop-status, .sync-claim-notice),
+.aero .training-history :is(.history-header h1, #historySyncNotice),
+.aero .training-history .history-expand:not(.history-card, #arbatRecognitions) > summary,
+.aero .training-history .history-actions .history-button:not(.history-button--primary) {
+  color: var(--tinta);
+}
+.aero .training-history .history-actions .history-button--primary { color: #1e2429; }
+
+.aero .app-entrenamiento :is(.heading .date, .sync-desktop-details),
+.aero .training-history :is(.history-intro, .data-scope, .history-privacy, #historySyncDiagnostic) {
+  color: var(--grafito);
+}
+.aero .app-entrenamiento .sync-desktop-status:hover { background: #ffffff0d; }
+.aero .app-entrenamiento :is(.sync-desktop-status, .sync-status-button):focus-visible { outline-color: #ffd29e; }
+.aero .training-history .history-loading,
+.aero .training-history .history-login {
+  background: var(--aero-panel);
+  border-color: var(--borde);
+  color: var(--tinta);
+}
+.aero .training-history :is(.history-loading p, .history-login p) { color: var(--grafito); }
+.aero .training-history .history-login h2 { color: var(--tinta); }
+.aero .training-history .kpi strong { color: var(--diana); }
+
+.aero[data-aero-simple] {
+  --aero-glass: none;
+  background: var(--papel);
+}
+.aero[data-aero-simple] .site-header { background-image: none; }
+.aero[data-aero-simple] .aero-hero-photo { display: none; }
+.aero[data-aero-simple] .aero-hero-grid { grid-template-columns: minmax(0, 1fr); }
+
+@media (prefers-reduced-transparency: reduce) {
+  .aero { --aero-glass: none; }
+  .aero .site-header { background-image: none; }
+  .aero-hero-photo figcaption { background: #151c24; backdrop-filter: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aero :is(.btn-primary, .nav-cta) .ring-icon,
+  .aero .nav-toggle span { transition: none; }
+  .aero :is(.btn-primary, .nav-cta):hover .ring-icon { transform: none; }
+}
+
+@media (max-width: 720px) {
+  .aero-hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .aero .site-nav { gap: 0; }
+  .aero .site-header .site-logo img { height: 44px; }
+}

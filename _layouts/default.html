@@ -1,22 +1,33 @@
+{%- assign aero_theme = false -%}
+{%- assign page_section = page.url | remove_first: '/' | split: '/' | first -%}
+{%- if page.url == '/' or page_section == 'instructores' or page_section == 'entrenamiento' -%}
+  {%- assign aero_theme = true -%}
+{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: 'es-BO' }}">
 <head>
 {% include head.html %}
+{% if aero_theme %}
+<link rel="stylesheet" href="{{ '/assets/css/aero.css?v=1' | relative_url }}">
+<script src="{{ '/assets/js/aero.js?v=1' | relative_url }}" defer></script>
+{% endif %}
 </head>
 
-<body class="{% if page.hero %}has-hero{% endif %}">
+<body class="{% if page.hero %}has-hero {% endif %}{% if aero_theme %}aero{% endif %}">
 
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6FMDF4K"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
+{% if aero_theme %}<a class="aero-skip" href="#contenido-principal">Saltar al contenido</a>{% endif %}
 {% include header.html %}
-<main>
+<main{% if aero_theme %} id="contenido-principal" tabindex="-1"{% endif %}>
 {% if page.hero %}
 <section class="hero">
   <div class="ring-bg" aria-hidden="true"></div>
-  <div class="wrap">
+  <div class="wrap{% if page.url == '/' %} aero-hero-grid{% endif %}">
+    {% if page.url == '/' %}<div>{% endif %}
     {% if page.hero_eyebrow %}<p class="section-label section-label--dot">{{ page.hero_eyebrow }}</p>{% endif %}
     <h1>{{ page.title }}{% if page.hero_lema %} <span class="lema">{{ page.hero_lema }}</span>{% endif %}</h1>
     {% if page.hero_sub %}<p class="sub">{{ page.hero_sub }}</p>{% endif %}
@@ -31,6 +42,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       {% endif %}
       {% endif %}
     </div>
+    {% endif %}
+    {% if page.url == '/' %}
+    </div>
+    <figure class="aero-hero-photo">
+      <img src="{{ '/assets/images/grupales/dos_arqueros.jpg' | relative_url }}" alt="Dos arqueros practican al aire libre frente a las dianas de arbat." width="1024" height="1024" fetchpriority="high">
+      <figcaption>Campo de tiro de arbat</figcaption>
+    </figure>
     {% endif %}
   </div>
 </section>
