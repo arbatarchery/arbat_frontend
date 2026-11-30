@@ -15,12 +15,6 @@ Estos son los bloques fijos. Elegí el que te acomode y agendá — no hace falt
 
 ## Agenda previa
 
-No trabajamos con walk-in: si llegás sin agendar, no hay garantía de cupo ni de equipo disponible. Agendá desde el calendario o escribinos por WhatsApp y te confirmamos el horario.
+No trabajamos con walk-in: si llegás sin agendar, es posible que no tengamos cupo o equipo disponible. Escribinos por WhatsApp y te confirmamos el horario.
 
 {% include whatsapp-cta.html texto="Reservar por WhatsApp" mensaje="Hola arbat, quiero agendar una sesión de tiro con arco." %}
-
-## Calendario
-
-Mirá qué horarios ya están ocupados antes de elegir el tuyo:
-
-{% include calendar-eventos-embed.html %}
