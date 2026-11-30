@@ -1,6 +1,6 @@
 {%- assign aero_theme = false -%}
 {%- assign page_section = page.url | remove_first: '/' | split: '/' | first -%}
-{%- if page.url == '/' or page_section == 'instructores' or page_section == 'entrenamiento' -%}
+{%- if page.url == '/' or page_section == 'instructores' or page_section == 'entrenamiento' or page_section == 'ubicacion' or page_section == 'clases' or page_section == 'reservar' -%}
   {%- assign aero_theme = true -%}
 {%- endif -%}
 <!DOCTYPE html>
@@ -8,8 +8,7 @@
 <head>
 {% include head.html %}
 {% if aero_theme %}
-<link rel="stylesheet" href="{{ '/assets/css/aero.css?v=1' | relative_url }}">
-<script src="{{ '/assets/js/aero.js?v=1' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/css/aero.css?v=2' | relative_url }}">
 {% endif %}
 </head>
 

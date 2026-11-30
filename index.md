@@ -155,7 +155,6 @@ hero_cta_secundario_url: "#clases"
     <p>Coordinamos el día y el horario por WhatsApp, con el equipo listo para vos.</p>
     <div class="ctas">
       {% include whatsapp-cta.html texto="Reservar por WhatsApp" mensaje="Hola arbat, quiero reservar mi primera clase de tiro con arco." %}
-      <a class="btn-secondary" href="{{ '/reservar/' | relative_url }}">Llenar el formulario de reserva</a>
     </div>
   </div>
 </div>
