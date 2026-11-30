@@ -1,8 +1,12 @@
 <header class="site-header">
   <div class="header-fila wrap">
     <a class="site-logo" href="{{ '/' | relative_url }}">
+      {% if aero_theme %}
+      <img src="{{ '/assets/images/arbat-logo-2026-b.png' | relative_url }}" alt="arbat, Escuela de Tiro con Arco" width="1920" height="893">
+      {% else %}
       <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="{{ site.arbat.nombre }}">
       <span class="site-logo-texto">{{ site.arbat.nombre | downcase }}</span>
+      {% endif %}
     </a>
     <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
       <a href="{{ '/clases/' | relative_url }}">Clases</a>
@@ -24,6 +28,9 @@
       </div>
 
 
+    {% if aero_theme %}
+    <button class="aero-toggle" type="button" aria-pressed="false" hidden>Vista simple</button>
+    {% endif %}
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
       <span></span><span></span><span></span>
     </button>
