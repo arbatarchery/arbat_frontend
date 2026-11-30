@@ -1,6 +1,6 @@
 {%- assign aero_theme = false -%}
 {%- assign page_section = page.url | remove_first: '/' | split: '/' | first -%}
-{%- if page.url == '/' or page_section == 'instructores' or page_section == 'entrenamiento' or page_section == 'ubicacion' or page_section == 'clases' or page_section == 'reservar' -%}
+{%- if page.url == '/' or page_section == 'instructores' or page_section == 'entrenamiento' or page_section == 'ubicacion' or page_section == 'clases' or page_section == 'reservar' or page_section == 'horarios' -%}
   {%- assign aero_theme = true -%}
 {%- endif -%}
 <!DOCTYPE html>
