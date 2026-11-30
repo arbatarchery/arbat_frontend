@@ -15,7 +15,7 @@
   {% assign wa_numero = site.arbat.telefono_whatsapp_reservas | remove: '+' | remove: ' ' %}
   {% assign wa_mensaje = 'Hola arbat, quiero reservar una clase: ' | append: page.title | url_encode %}
   <p class="clase-cta">
-    <a class="btn-primary" href="https://wa.me/{{ wa_numero }}?text={{ wa_mensaje }}" target="_blank" rel="noopener"><span class="ring-icon" aria-hidden="true"></span>Reservar</a>
+    <a class="btn-primary cta-whatsapp" href="https://wa.me/{{ wa_numero }}?text={{ wa_mensaje }}" target="_blank" rel="noopener"><span class="ring-icon" aria-hidden="true"></span>Reservar</a>
   </p>
 </article>
 </div>

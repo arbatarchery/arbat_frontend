@@ -1,0 +1,2 @@
+{%- assign numero_reserva = site.arbat.telefono_whatsapp_reservas | remove: '+' | remove: ' ' -%}
+https://wa.me/{{ numero_reserva }}?text={{ 'Hola arbat, quiero reservar una clase de tiro con arco.' | url_encode -}}

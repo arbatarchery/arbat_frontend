@@ -1043,3 +1043,20 @@ button.btn-primary {
     padding-top: 32px;
   }
 }
+
+// Los enlaces de reserva por WhatsApp usan el mismo verde en ambos temas.
+.btn-primary.cta-whatsapp,
+.site-nav a.nav-cta-reservar {
+  background: #25d366;
+  color: #102619;
+}
+
+.btn-primary.cta-whatsapp:hover,
+.site-nav a.nav-cta-reservar:hover {
+  background: #42df7e;
+  color: #102619;
+  opacity: 1;
+}
+
+.btn-primary.cta-whatsapp .ring-icon { border-color: currentColor; }
+.btn-primary.cta-whatsapp .ring-icon::after { background: currentColor; }

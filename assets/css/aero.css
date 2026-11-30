@@ -22,30 +22,15 @@
 .aero .site-nav { gap: clamp(12px, 1.6vw, 22px); }
 .aero .site-nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
 
-.aero :is(.btn-primary, .nav-cta, .site-nav a.nav-cta-reservar) {
+.aero :is(.btn-primary:not(.cta-whatsapp), .nav-cta) {
   color: #23160d;
   background: var(--diana);
 }
-.aero .site-nav a.nav-cta-reservar:hover { color: #23160d; }
 .aero :is(.btn-primary, .nav-cta) { white-space: normal; }
 
 .aero :is(.btn-primary, .nav-cta) .ring-icon,
 .aero :is(.btn-primary, .nav-cta) .ring-icon::after { border-color: currentColor; }
 .aero :is(.btn-primary, .nav-cta) .ring-icon::after { background: currentColor; }
-
-.aero .aero-toggle {
-  min-height: 44px;
-  padding: .45rem .7rem;
-  background: var(--piedra);
-  color: var(--tinta);
-  border: 1px solid #81909d;
-  border-radius: 8px;
-  font: inherit;
-  font-size: .9rem;
-  cursor: pointer;
-}
-
-.aero-toggle[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--diana); }
 
 .aero .aero-skip {
   position: absolute;
@@ -146,14 +131,6 @@
 .aero .training-history :is(.history-loading p, .history-login p) { color: var(--grafito); }
 .aero .training-history .history-login h2 { color: var(--tinta); }
 .aero .training-history .kpi strong { color: var(--diana); }
-
-.aero[data-aero-simple] {
-  --aero-glass: none;
-  background: var(--papel);
-}
-.aero[data-aero-simple] .site-header { background-image: none; }
-.aero[data-aero-simple] .aero-hero-photo { display: none; }
-.aero[data-aero-simple] .aero-hero-grid { grid-template-columns: minmax(0, 1fr); }
 
 @media (prefers-reduced-transparency: reduce) {
   .aero { --aero-glass: none; }
