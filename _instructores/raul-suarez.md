@@ -12,22 +12,23 @@ resumen: "Entrenador certificado en 2025 junto a Sebastián Bedregal, con quien 
 
 ## Perfil
 
-Raúl es socio fundador del primer club de tiro con arco de Santa Cruz de la Sierra. Descubrió el deporte incluso antes de esa fundación, con arcos artesanales hechos por su amigo Raúl Santalla, una persona muy querida que falleció con el tiempo. Desde su primera flecha quedó enganchado, y siguió practicando durante varios años.
+Raúl Suárez lanzó su primera flecha con un arco artesanal que había hecho su amigo Raúl Santalla. Quedó tan fascinado que quiso tener su propio arco. Con la guía de su amigo y mucha paciencia, construyeron otro arco juntos. Raúl siguió practicando durante varios años.
 
-Ejerció como presidente del club, un cargo que lo mantuvo cerca de la organización aunque lo alejó de la práctica activa por un tiempo. En esos años acompañó a la asociación con fotos y videos en competencias. A comienzos de 2025 hizo el curso de entrenadores junto a Sebastián Bedregal y otros entrenadores de distintas partes del país. Con esa formación, cofundó la Escuela arbat junto a Sebastián e inició esta nueva etapa: como entrenador, y también como arquero.
+Fue socio fundador del primer club de tiro con arco de Santa Cruz de la Sierra y más adelante ejerció como presidente, aunque el cargo lo alejó de la práctica deportiva. Durante esos años siguió acompañando a la asociación y documentando las competencias con fotos y videos.
 
+A comienzos de 2025 se formó como entrenador junto a colegas de distintas regiones de Bolivia. Después cofundó la Escuela arbat con Sebastián Bedregal, con quien inició una nueva etapa como entrenador y arquero.
 
-También es socio fundador del [Club Deportivo Nyctibius Archery (CDNA)](https://www.instagram.com/nyctibius.archery/).
-
+También es socio fundador del [Club Deportivo Nyctibius Archery (CDNA)](https://www.instagram.com/nyctibius.archery/), un club dedicado a disfrutar del tiro con arco como actividad deportiva y recreativa.
 
 ## Trayectoria
 
-* Socio fundador del primer club de tiro con arco de Santa Cruz de la Sierra.
-* Arquero activo durante varios años, con paso por la presidencia del club.
-* Acompañante constante de la asociación, con fotos y videos durante competencias.
+- Socio fundador y expresidente del primer club de tiro con arco de Santa Cruz de la Sierra.
+- Cofundador e instructor de la Escuela arbat.
+- Socio fundador del Club Deportivo Nyctibius Archery (CDNA).
 
+## Formación
 
-## Formación como entrenador
-
-* Curso de entrenadores en 2025, junto a Sebastián Bedregal y entrenadores de otras regiones de Bolivia.
-* Cofundador de la Escuela arbat, donde combina su rol de entrenador con su propio camino como arquero.
+- 2009: Ingeniería Electrónica (UPSA).
+- 2018: Diplomado en Educación Superior (Universidad Salesiana de Bolivia).
+- 2019: Maestría en Finanzas Corporativas (UAGRM Business School).
+- 2025: Curso de entrenadores de tiro con arco, con certificación de World Archery y del Comité Olímpico Boliviano.

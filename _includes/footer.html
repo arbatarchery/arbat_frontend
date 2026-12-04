@@ -2,13 +2,12 @@
   <div class="wrap footer-grid">
     <div class="footer-col footer-col--nap">
       <p class="footer-nombre">{{ site.arbat.nombre }}, {{ site.arbat.lema }}</p>
-      <p>{{ site.arbat.direccion }}</p>
+      <p><a href="{{ site.arbat.google_maps_url }}">{{ site.arbat.direccion }}</a></p>
       <p>Email: <a href="mailto:{{ site.arbat.email }}">{{ site.arbat.email }}</a></p>
       <p>
         WhatsApp:
-        {% for telefono in site.arbat.telefono_whatsapp %}
-        <a href="https://wa.me/{{ telefono | remove: '+' | remove: ' ' }}" target="_blank" rel="noopener">{{ telefono }}</a>{% if forloop.last == false %} · {% endif %}
-        {% endfor %}
+        {% assign telefono = site.arbat.telefono_whatsapp_reservas %}
+        <a href="https://wa.me/{{ telefono | remove: '+' | remove: ' ' }}" target="_blank" rel="noopener">{{ telefono }}</a>
       </p>
       <p><a href="{{ site.arbat.instagram }}" target="_blank" rel="noopener">Instagram: @arbat.archery</a></p>
     </div>
