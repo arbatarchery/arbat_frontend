@@ -1,11 +1,14 @@
+{%- assign aero_theme = true -%}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: 'es-BO' }}">
 <head>
 {% include head.html %}
+<link rel="stylesheet" href="{{ '/assets/css/aero.css?v=2' | relative_url }}">
 </head>
-<body>
+<body class="aero">
+<a class="aero-skip" href="#contenido-principal">Saltar al contenido</a>
 {% include header.html %}
-<main>
+<main id="contenido-principal" tabindex="-1">
 <div class="wrap wrap--page">
 {% include breadcrumbs.html %}
 <article class="clase">
